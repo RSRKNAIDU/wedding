@@ -1,0 +1,109 @@
+/* Keep long couple names balanced across desktop and tablet widths. */
+@media (min-width: 1024px) {
+  .floral-invitation .floral-hero-grid {
+    grid-template-columns: minmax(0, 1.18fr) minmax(0, 0.82fr);
+  }
+
+  .floral-invitation .floral-hero-copy {
+    padding-inline: clamp(1.25rem, 2.5vw, 3rem);
+  }
+
+  .floral-invitation .hero-names-title,
+  .floral-clay .floral-invitation .hero-names-title {
+    width: min(100%, 58rem);
+    font-size: clamp(3.75rem, 5.8vw, 5.5rem);
+    line-height: 1.04;
+  }
+
+  .floral-invitation .hero-names-groom,
+  .floral-invitation .hero-names-bride {
+    width: 100%;
+    max-width: 100%;
+    text-wrap: balance;
+  }
+
+  .floral-invitation .floral-hero-portrait {
+    padding-inline: clamp(0.5rem, 1.5vw, 1.5rem);
+  }
+
+  .floral-invitation .hero-characters-img {
+    max-width: min(100%, 38rem);
+  }
+}
+
+@media (min-width: 641px) and (max-width: 1023px) {
+  .floral-invitation .floral-hero-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .floral-invitation .floral-hero-copy {
+    width: min(100%, 72rem);
+    margin-inline: auto;
+    padding-inline: clamp(1.25rem, 4vw, 3rem);
+  }
+
+  .floral-invitation .hero-names-title,
+  .floral-clay .floral-invitation .hero-names-title {
+    width: min(100%, 56rem);
+    font-size: clamp(3.25rem, 6vw, 4.5rem);
+    line-height: 1.05;
+  }
+
+  .floral-invitation .hero-names-groom,
+  .floral-invitation .hero-names-bride {
+    width: 100%;
+    text-wrap: balance;
+  }
+}
+
+@media (max-width: 640px) {
+  .floral-invitation .hero-names-title,
+  .floral-clay .floral-invitation .hero-names-title {
+    width: min(100%, 38rem);
+    font-size: clamp(2.5rem, 8vw, 3.2rem);
+    line-height: 1.08;
+  }
+
+  .floral-invitation .hero-names-groom,
+  .floral-invitation .hero-names-bride {
+    width: 100%;
+    text-wrap: balance;
+  }
+}
+
+/* Keep the calendar and location icons aligned with the first line of detail text. */
+.floral-invitation .inv-detail {
+  align-items: flex-start;
+}
+
+.floral-invitation .inv-detail > svg {
+  flex: 0 0 auto;
+  margin-top: 0.15em;
+}
+
+.floral-invitation .inv-detail > div {
+  min-width: 0;
+}
+/* Keep date and venue icons beside the first line on narrow screens too. */
+.floral-clay .floral-invitation .inv-detail > svg {
+  display: block;
+}
+
+.floral-invitation .ec-detail-row--venue {
+  align-items: flex-start;
+}
+
+.floral-invitation .ec-detail-row--venue .ec-icon-wrap {
+  flex: 0 0 auto;
+  margin-top: 0.2rem;
+}
+.floral-invitation .hero-hashtag {
+  margin: 0.35rem 0 0;
+  color: #6b1020;
+  font-family: var(--sans);
+  font-size: clamp(0.9rem, 1.5vw, 1.1rem);
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-align: center;
+  text-transform: none;
+}

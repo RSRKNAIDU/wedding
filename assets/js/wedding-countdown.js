@@ -60,6 +60,7 @@ function mountWeddingCountdown(root) {
       return false;
     }
     const remaining = getCountdownParts(target, now);
+    root.hidden = false;
     fallback.hidden = true;
     if (remaining.totalSeconds === 0) {
       values.hidden = true;
